@@ -93,4 +93,28 @@
             </plugins>
         </pluginManagement>
     </build>
+
+    <repositories>
+        <!--        <repository>-->
+        <!--            <id>central-snapshots</id>-->
+        <!--            <url>https://central.sonatype.com/repository/maven-snapshots/</url>-->
+        <!--            <snapshots>-->
+        <!--                <enabled>true</enabled>-->
+        <!--            </snapshots>-->
+        <!--        </repository>-->
+        <repository>
+            <id>2645241-snapshot-klM4WI</id>
+            <url>https://packages.aliyun.com/69a690f87a1ed8d3da0191c6/maven/2645241-snapshot-klm4wi</url>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+        </repository>
+        <repository>
+            <id>central</id>
+            <url>https://repo.maven.apache.org/maven2</url>
+        </repository>
+    </repositories>
 </project>
